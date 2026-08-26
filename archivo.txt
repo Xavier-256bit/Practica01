@@ -1,2 +1,6 @@
 Proyecto de prueba
 Nuevos cambios en la rama feature
+<<<<<<< HEAD
+=======
+Nuevo cambio en feature
+>>>>>>> feature
